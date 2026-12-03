@@ -213,6 +213,7 @@
   "author": "Forward Future",
   "desktopName": "folio-pdf-reader.desktop",
   "overrides": {
-    "katex": "$katex"
+    "katex": "$katex",
+    "tar": "^8.0.2"
   }
 }
