@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.18.1
+
+- You can digitally sign a PDF that's already signed, by someone else or by you. Each signature is added after the ones before it, so they all stay valid. A signed PDF's empty signature fields are offered as places to sign.
+
 ## 1.18.0
 
 - Folio is now available in Spanish. It follows your computer's language, or choose one in **Settings → General → Language** (System, English, or Español). The change applies right away, in every open tab and in the app menus.
